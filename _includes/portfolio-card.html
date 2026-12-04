@@ -1,0 +1,30 @@
+{% include base_path %}
+
+{% assign card_title = post.title | markdownify | remove: "<p>" | remove: "</p>" %}
+{% assign card_image = post.image %}
+{% assign card_excerpt = post.summary | default: post.excerpt | strip_html | strip %}
+
+<article class="portfolio-card" itemscope itemtype="http://schema.org/CreativeWork">
+  {% if card_image %}
+    <a class="portfolio-card__media" href="{{ base_path }}{{ post.url }}" aria-label="{{ card_title | strip_html }}">
+      <img src="{{ base_path }}{{ card_image }}" alt="{{ card_title | strip_html }}" loading="lazy"{% if post.image_position %} style="object-position: {{ post.image_position }};"{% endif %}>
+    </a>
+  {% endif %}
+  <div class="portfolio-card__body">
+    {% if post.category %}
+      <span class="portfolio-card__meta">{{ post.category }}</span>
+    {% endif %}
+    <h3 class="portfolio-card__title" itemprop="headline">
+      <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ card_title }}</a>
+    </h3>
+    {% if card_excerpt != "" %}
+      <p class="portfolio-card__excerpt" itemprop="description">{{ card_excerpt }}</p>
+    {% endif %}
+    <div class="portfolio-card__footer">
+      <a href="{{ base_path }}{{ post.url }}" rel="permalink">View details <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+      {% if post.video_url %}
+        <a href="{{ post.video_url }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-play-circle" aria-hidden="true"></i> {{ post.video_label | default: "Watch" }}</a>
+      {% endif %}
+    </div>
+  </div>
+</article>

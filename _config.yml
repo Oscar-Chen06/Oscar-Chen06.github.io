@@ -9,10 +9,10 @@
 # Basic Site Settings
 locale                   : "en-US"
 site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Chen sirui"
-title_separator          : "-"
-name                     : "Chensirui"
-description              : "Chensirui's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+title                    : "Chen Sirui"
+title_separator          : "·"
+name                     : "Chen Sirui"
+description              : "Chen Sirui (Oscar) — Computer Science undergraduate at Harbin Institute of Technology, Shenzhen."
 url                      : "https://cv.os0681.top"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Oscar-Chen06/Oscar-Chen06.github.io"
@@ -23,11 +23,12 @@ repository               : "Oscar-Chen06/Oscar-Chen06.github.io"
 author:
   # Biographic information
   avatar           : "avatar.png"
-  name             : "Chensirui（Oscar）"
+  name             : "Chen Sirui"
+  nickname         : "Oscar"
   pronouns         : # example: "she/her"  
-  bio              : "Step up, or step aside"
-  location         : "ShenZhen China"
-  employer         : "Harbin Institute of Technology"
+  bio              : "Step up, or step aside."
+  location         : "Shenzhen, China"
+  employer         : "HIT, Shenzhen"
   uri              : # URL
   email            : "182006@qq.com" 
 

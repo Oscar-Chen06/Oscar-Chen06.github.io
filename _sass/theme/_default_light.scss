@@ -2,47 +2,55 @@
     DEFAULT THEME - LIGHT VERSION
     ========================================================================== */
 /* Color codes used for the theme */
-$primary-color              : #2f7f93;
-$gray                       : #7a8288;
-$dark-gray                  : mix(#000, $gray, 40%);
-$darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : mix(#fff, $gray, 50%);
-$lighter-gray               : mix(#fff, $gray, 90%);
+$primary-color              : #1b5e6f;
+$gray                       : #52606d;
+$dark-gray                  : #18222a;
+$darker-gray                : #10171d;
+$light-gray                 : #6c7a86;
+$lighter-gray               : #e6e2da;
 
 /* Color codes used for the site */
-$danger-color               : #ee5f5b;
-$info-color                 : #2f7f93;
-$notice-color               : #7a8288;
-$success-color              : #62c462;
-$warning-color              : #f89406;
+$danger-color               : #c94a4a;
+$info-color                 : #1b5e6f;
+$notice-color               : #52606d;
+$success-color              : #2f855a;
+$warning-color              : #c77d1a;
 
 /* Other basic settings for the template */
-$border-radius              : 4px;
-$box-shadow                 : 0 1px 1px rgba(0, 0, 0, 0.125);
-$global-transition          : all 0.2s ease-in-out;
-$masthead-height            : 70px;
-$navicon-width              : 28px;
-$navicon-height             : 4px;
-$sidebar-link-max-width     : 250px;
+$border-radius              : 10px;
+$box-shadow                 : 0 2px 12px rgba(24, 34, 42, 0.06);
+$global-transition          : all 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+$masthead-height            : 68px;
+$navicon-width              : 24px;
+$navicon-height             : 2px;
+$sidebar-link-max-width     : 270px;
 $sidebar-screen-min-width   : 1024px;
 
 /* Default light theme for the site */
 :root {
     --global-base-color                 : #{$primary-color};
-    --global-bg-color                   : #fff;
-    --global-footer-bg-color            : #f2f3f3;
-    --global-border-color               : #{$lighter-gray};
-    --global-dark-border-color          : #bdc1c4;
-    --global-code-background-color      : #fafafa;
+    --global-bg-color                   : #faf9f6;
+    --global-surface-color              : #ffffff;
+    --global-surface-subtle             : #f3f1ec;
+    --global-masthead-bg                : rgba(250, 249, 246, 0.84);
+    --global-footer-bg-color            : #f4f2ed;
+    --global-border-color               : rgba(24, 34, 42, 0.09);
+    --global-dark-border-color          : rgba(24, 34, 42, 0.14);
+    --global-code-background-color      : #f2efe9;
     --global-code-text-color            : #{$darker-gray};
-    --global-fig-caption-color          : mix(#fff,  #{$dark-gray}, 25%);
-    --global-link-color                 : #52adc8;
-    --global-link-color-hover           : mix(#000, #2f7f93, 25%);
-    --global-link-color-visited         : mix(#fff, #2f7f93, 25%);  
-    --global-masthead-link-color        : #{$dark-gray};
-    --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);    
-    --global-text-color                 : #{$dark-gray};
-    --global-text-color-light           : #{$light-gray};
-    --global-thead-color                : #{$lighter-gray};
+    --global-fig-caption-color          : #66737f;
+    --global-link-color                 : #1b5e6f;
+    --global-link-color-hover           : #12424f;
+    --global-link-color-visited         : #256f82;
+    --global-accent-soft                : rgba(27, 94, 111, 0.09);
+    --global-warm-accent                : #c84b31;
+    --global-masthead-link-color        : #42505c;
+    --global-masthead-link-color-hover  : #18222a;
+    --global-text-color                 : #18222a;
+    --global-text-color-secondary       : #4b5966;
+    --global-text-color-light           : #6c7a86;
+    --global-thead-color                : #efece6;
+    --global-shadow-sm                  : 0 1px 2px rgba(24, 34, 42, 0.05), 0 4px 14px rgba(24, 34, 42, 0.04);
+    --global-shadow-md                  : 0 4px 12px rgba(24, 34, 42, 0.06), 0 16px 36px rgba(24, 34, 42, 0.07);
 }
 

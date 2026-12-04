@@ -9,10 +9,24 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* B.S. in [Computer Science], Harbin Institute of Technology, Shenzhen, 2025 - Present
-* High School Diploma, Shenzhen Middle School, 2022 - 2025
+## Education
+
+<div class="cv-timeline">
+  <div class="cv-entry">
+    <div class="cv-entry__period">2025 – Present</div>
+    <div class="cv-entry__body">
+      <p class="cv-entry__title">B.S. in Computer Science</p>
+      <p class="cv-entry__org">Harbin Institute of Technology, Shenzhen</p>
+    </div>
+  </div>
+  <div class="cv-entry">
+    <div class="cv-entry__period">2022 – 2025</div>
+    <div class="cv-entry__body">
+      <p class="cv-entry__title">High School Diploma</p>
+      <p class="cv-entry__org">Shenzhen Middle School</p>
+    </div>
+  </div>
+</div>
 
 <!--
 Work experience
