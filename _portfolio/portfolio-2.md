@@ -1,21 +1,19 @@
 ---
-title: "Portfolio Item 2"
-category: "Project"
+title: "Robotic Arm Summer Research"
+category: "Research · Robotics"
 image: "/images/huiming.jpg"
-image_position: "center 45%"
-summary: "Performed as the lead violinist in front of an audience of 100+ students and faculty."
-video_url: "https://www.bilibili.com/video/BV1p8Js6tEAq"
-video_label: "Bilibili · BV1p8Js6tEAq"
-excerpt: "Performed as the lead violinist in front of an audience of 100+ students and faculty."
+image_position: "center 48%"
+summary: "Summer research project focused on robotic arm systems and hands-on hardware exploration."
+excerpt: "Summer research project focused on robotic arm systems and hands-on hardware exploration."
 collection: portfolio
 ---
 
 <figure class="portfolio-figure">
-  <img src="/images/huiming.jpg" alt="Portfolio project showcase">
-  <figcaption>Project showcase photo.</figcaption>
+  <img src="/images/huiming.jpg" alt="Robotic arm summer research team photo">
+  <figcaption>Robotic arm summer research — team photo with the prototype setup.</figcaption>
 </figure>
 
-Performed as the lead violinist in front of an audience of 100+ students and faculty. You can watch the recording at [BV1p8Js6tEAq](https://www.bilibili.com/video/BV1p8Js6tEAq).
+Participated in a summer research project in the area of robotic arm systems, collaborating with teammates on hands-on experimentation and system integration.
 
 <p class="hero-actions">
   <a class="editorial-btn editorial-btn--secondary" href="/portfolio/">
