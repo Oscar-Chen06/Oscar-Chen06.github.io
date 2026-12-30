@@ -482,12 +482,6 @@ b, i, strong, em, blockquote, p, q, span, figure, h1, h2, header, tr, td {
   box-shadow: none;
   z-index: auto;
 
-  @media (max-width: 959px) {
-    flex-direction: row;
-    flex-wrap: wrap;
-    gap: 0.5rem 1rem;
-  }
-
   &::before,
   &::after {
     display: none;
